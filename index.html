@@ -6,11 +6,11 @@
     
     <!-- SNS 공유 설정 -->
     <meta property="og:type" content="website">
-    <meta property="og:title" id="og-title" content="Mega Medical - In Goo Song">
+    <meta property="og:title" id="og-title" content="Mega Medical - Yong Jin Park">
     <meta property="og:description" id="og-desc" content="Domestic Sales Team / Director">
     <meta property="og:image" content="https://www.megamedical.co.kr/img/common/logo.png">
 
-    <title>Mega Medical - In Goo Song</title>
+    <title>Mega Medical - Yong Jin Park</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -192,7 +192,7 @@
                 <span class="logo-bottom">MEDICAL</span>
             </div>
             <div class="avatar-circle">
-                <span id="avatar-text" class="avatar-initial">IG</span>
+                <span id="avatar-text" class="avatar-initial">YJ</span>
             </div>
         </div>
 
@@ -200,8 +200,8 @@
         <div class="content">
             <div class="mb-10">
                 <h1 class="text-3xl font-extrabold text-slate-800">
-                    <span data-lang="ko">송인구</span>
-                    <span data-lang="en">In Goo Song</span>
+                    <span data-lang="ko">박용진</span>
+                    <span data-lang="en">Yong Jin Park</span>
                 </h1>
                 <p class="text-sm font-bold text-orange-600 mt-1">
                     <span data-lang="ko">국내영업팀 | 이사</span>
@@ -224,7 +224,7 @@
                         <span class="text-[10px] font-bold text-slate-500 mt-1" data-lang="ko">직통 전화</span>
                         <span class="text-[10px] font-bold text-slate-500 mt-1" data-lang="en">Call</span>
                     </a>
-                    <a href="mailto:igsong@megamedical.co.kr" class="soft-item py-4 rounded-2xl group">
+                    <a href="mailto:yjpark@megamedical.co.kr" class="soft-item py-4 rounded-2xl group">
                         <i class="fa-solid fa-envelope text-orange-400 text-xl group-hover:scale-110 transition-transform"></i>
                         <span class="text-[10px] font-bold text-slate-500 mt-1" data-lang="ko">이메일</span>
                         <span class="text-[10px] font-bold text-slate-500 mt-1" data-lang="en">Email</span>
@@ -302,7 +302,7 @@
             });
 
             const avatar = document.getElementById('avatar-text');
-            avatar.innerText = lang === 'ko' ? "IG" : "IS";
+            avatar.innerText = lang === 'ko' ? "YJ" : "YP";
         }
 
         function downloadVCard() {
@@ -310,22 +310,22 @@
             let displayName, fileName;
             
             if (currentLang === 'ko') {
-                displayName = "송인구 (메가메디칼)";
-                fileName = `송인구_메가메디칼.vcf`;
+                displayName = "박용진 (메가메디칼)";
+                fileName = `박용진_메가메디칼.vcf`;
             } else {
-                displayName = "In Goo Song (Mega Medical)";
-                fileName = `InGooSong_MegaMedical.vcf`;
+                displayName = "Yong Jin Park (Mega Medical)";
+                fileName = `YongJinPark_MegaMedical.vcf`;
             }
             
             const vCardData = [
                 "BEGIN:VCARD", "VERSION:3.0",
-                currentLang === 'ko' ? "N;CHARSET=UTF-8:;송인구;;;" : "N;CHARSET=UTF-8:Song;In Goo;;;",
+                currentLang === 'ko' ? "N;CHARSET=UTF-8:;박용진;;;" : "N;CHARSET=UTF-8:Park;Yong Jin;;;",
                 "FN;CHARSET=UTF-8:" + displayName,
                 "ORG;CHARSET=UTF-8:Mega Medical (주)메가메디칼",
                 "TITLE;CHARSET=UTF-8:Director (국내영업팀 이사)",
                 "TEL;TYPE=CELL:" + phone,
                 "TEL;TYPE=WORK:02-3662-4495",
-                "EMAIL:igsong@megamedical.co.kr",
+                "EMAIL:yjpark@megamedical.co.kr",
                 "ADR;TYPE=WORK;CHARSET=UTF-8:;;5F, 439, Bongeunsa-ro;Gangnam-gu;Seoul;06097;Korea",
                 "URL:http://www.megamedical.co.kr",
                 "END:VCARD"
